@@ -12,6 +12,14 @@ Dibuat sebagai latihan Materi 14: Flutter Layout dan Widget.
 ## Widget yang Digunakan
 Scaffold, SafeArea, SingleChildScrollView, Column, Row, Container, Text, Icon, SizedBox, ListView, ClipRRect, Image.asset, Image.network
 
+## Tampilan Aplikasi
+
+### Latihan 1: Tampilan Detail Tempat Wisata
+![Latihan 1](screenshots/latihan1.jpeg)
+
+### Latihan 2: Perbaikan Tampilan (Foto dan Slider)
+![Latihan 2](screenshots/latihan2.jpeg)
+
 ## Cara Menjalankan
 1. Clone repository ini
    ```
